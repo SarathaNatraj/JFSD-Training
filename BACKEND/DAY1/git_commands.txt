@@ -1,3 +1,4 @@
+//For the 1st time
 git init
 git add Backend/
 git remote add origin <<Your repo>>
@@ -7,7 +8,7 @@ git config --global user.name "<<Your Name" -> GitHub.com/<<Your_Name/
 git branch -M main
 git push -u origin master
 
-
+//For subsequent file commits
 git add BackEnd/
 git commit -m "Adding Day 2 files"
 git push -u origin master
