@@ -1,0 +1,5 @@
+git init
+git remote add origin <<Your repo>>
+git add .
+git commit -m "Initial commit"
+git push -u origin master
