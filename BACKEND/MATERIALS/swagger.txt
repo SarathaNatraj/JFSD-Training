@@ -1,0 +1,9 @@
+Add this dependency in pom.xml inside the dependencies, dependency section
+ <dependency>
+			<groupId>org.springdoc</groupId>
+			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+			<version>3.0.0</version>
+		</dependency>
+
+Access the webpage using this URL
+   http://localhost:<<Your_Port_No>>/swagger-ui/index.html
