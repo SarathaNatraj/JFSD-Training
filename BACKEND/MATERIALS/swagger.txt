@@ -6,4 +6,4 @@ Add this dependency in pom.xml inside the dependencies, dependency section
 		</dependency>
 
 Access the webpage using this URL
-   http://localhost:<<Your_Port_No>>/swagger-ui/index.html
+   http://localhost:<<Your_Port_No>>/swagger-ui.html
